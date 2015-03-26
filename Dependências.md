@@ -1,0 +1,47 @@
+# Dependências
+
+Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, disponíveis nos repositórios das principais distribuições Linux, sendo apenas necessário compilar as extensões do SQLite essenciais para a completa funcionalidade do projeto.
+
+## Softwares utilizados
+
+**libxml2-utils** é o pacote que contém os aplicativos **xmllint** e **xsltproc** responsáveis pela análise, extração e transformação de dados de documento HTML.
+
+**wget** é o software para download do arquivo compactado que contém o documento HTML da série temporal de todos os concursos da MegaSena baixado frequentemente, portanto requer utilização sofisticada visando reduzir consumo de banda e processamento.
+
+**unzip** é o software de compactação/descompactação do arquivo baixado que é descompactado, substituindo o arquivo HTML pré-existente conforme sua data de criação.
+
+**sqlite3** é o software de banco de dados resultantes da transformação dos dados extraídos do arquivo HTML em registros de tabelas SQL.
+
+**libsqlite3-dev** é a biblioteca de desenvolvimento do SQLite na mesma versão do software previamente citado, com a qual construiremos a extensão que aumenta a funcionalidade do SQLite com funções SQL de interesse particular ao projeto.
+
+**libpcre3-dev** é a biblioteca de desenvolvimento do PCRE, que torna possível o uso de expressões regulares na extensão.
+
+**libssl-dev** é a biblioteca de desenvolvimento do SSL, que torna possível o uso de funções criptográficas.
+
+**libglib2.0-dev** é a biblioteca de desenvolvimento do GNU C Library (<strong>glibc</strong>), que torna possível o uso de funções de suporte a caracteres Unicode.
+
+**gcc** é o <strong>compilador C da GNU<strong> padrão, para construção da extensão SQLite. O comando de compilação da extensão está encapsulado num script disponível no subdiretório <em><strong>sqlite</strong></em>.
+
+**make** é o utilitário que controla a compilação de executáveis e extensões.
+
+**r-base** é o pacote de instalação básica do <em><strong>GNU R Statistical Computation and Graphics System</strong></em> (aka <strong>R</strong>) em cujo ambiente serão computadas estatísticas e gráficos dos dados.
+
+**r-cran-rsqlite** é o driver para interface do <em><strong>R</strong></em> com o SQLite visando acesso aos dados tabelados dos concursos da MegaSena.
+
+**imagemagick** é o pacote que contém a suíte de softwares para criar, editar e compor imagens bitmap, entre eles o <em>convert</em>, com o qual transformamos imagens geradas pelo **R**.
+
+**pngcrush** é um software para otimização de arquivos <em>PNG</em> reduzindo o fluxo de dados na renderização de imagens geradas pelo **R**.
+
+## Montagem do projeto
+
+  1. Baixe os arquivos desse projeto:
+
+  <code>prompt/ <strong>git clone</strong> https://github.com/dekassegui/db-megasena.git</code>
+
+  2. Instale as dependências:
+
+  <code>prompt/db-megasena/ <strong>sudo apt-get install</strong> libxml2-utils wget unzip sqlite3 libsqlite3-dev libpcre3-dev libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite imagemagick pngcrush</code>
+
+  3. Compile as extensões do SQLite:
+
+  <code>prompt/db-megasena/sqlite/ <strong>make</strong></code>
