@@ -4,7 +4,9 @@ Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, di
 
 ## Softwares utilizados
 
-**libxml2-utils** é o pacote que contém os aplicativos **xmllint** e **xsltproc** responsáveis pela análise, extração e transformação de dados de documento HTML.
+**libxml2-utils** é o pacote que contém o aplicativo **xmllint** responsável pela análise e extração de dados de documento HTML.
+
+**xsltproc** é o pacote que contém o aplicativo **xsltproc** responsável pela transformação de dados de documento XML.
 
 **wget** é o software para download do arquivo compactado que contém o documento HTML da série temporal de todos os concursos da MegaSena baixado frequentemente, portanto requer utilização sofisticada visando reduzir consumo de banda e processamento.
 
@@ -40,7 +42,7 @@ Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, di
 
   2. Instale as dependências:
 
-  <code>prompt/db-megasena/ <strong>sudo apt-get install</strong> libxml2-utils wget unzip sqlite3 libsqlite3-dev libpcre3-dev libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite imagemagick pngcrush</code>
+  <code>prompt/db-megasena/ <strong>sudo apt-get install</strong> libxml2-utils xsltproc wget unzip sqlite3 libsqlite3-dev libpcre3-dev libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite imagemagick pngcrush</code>
 
   3. Compile as extensões do SQLite:
 
