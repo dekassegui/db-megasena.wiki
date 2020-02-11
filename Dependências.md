@@ -30,6 +30,10 @@ Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, di
 
 **r-cran-rsqlite** é o driver para interface do <em><strong>R</strong></em> com o SQLite visando acesso aos dados tabelados dos concursos da MegaSena.
 
+**r-cran-vcd** é o pacote para visualização de dados categóricos,implementando teste de aderência para distribuições discretas.
+
+**r-cran-rcmdrmisc** é o pacote para gerenciamento e geração de gráficos do Rcmdr, implementando plotagem de funções de distribuição discreta.
+
 **imagemagick** é o pacote que contém a suíte de softwares para criar, editar e compor imagens bitmap, entre eles o <em>convert</em>, com o qual transformamos imagens geradas pelo **R**.
 
 **pngcrush** é um software para otimização de arquivos <em>PNG</em> reduzindo o fluxo de dados na renderização de imagens geradas pelo **R**.
@@ -42,7 +46,10 @@ Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, di
 
   2. Instale as dependências:
 
-  <code>prompt/db-megasena/ <strong>sudo apt-get install</strong> libxml2-utils xsltproc wget unzip sqlite3 libsqlite3-dev libpcre3-dev libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite imagemagick pngcrush</code>
+  <code>prompt/db-megasena/ <strong>sudo apt-get install</strong>
+  libxml2-utils xsltproc wget unzip sqlite3 libsqlite3-dev libpcre3-dev
+  libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite r-cran-vcd
+  r-cran-rcmdrmisc imagemagick pngcrush</code>
 
   3. Compile as extensões do SQLite:
 
