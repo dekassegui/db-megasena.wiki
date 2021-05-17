@@ -38,6 +38,8 @@ Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, di
 
 **pngcrush** é um software para otimização de arquivos <em>PNG</em> reduzindo o fluxo de dados na renderização de imagens geradas pelo **R**.
 
+**tidy** é software consagrado para reparar documentos (x)html tornando-os válidos no padrão HTML da W3C, assim possibilitando extração de dados neles contidos via XSL.
+
 ## Montagem do projeto
 
   1. Baixe os arquivos desse projeto:
@@ -49,8 +51,8 @@ Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, di
   <code>prompt/db-megasena/ <strong>sudo apt-get install</strong>
   libxml2-utils xsltproc wget unzip sqlite3 libsqlite3-dev libpcre3-dev
   libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite r-cran-vcd
-  r-cran-rcmdrmisc imagemagick pngcrush</code>
+  r-cran-rcmdrmisc imagemagick pngcrush tidy</code>
 
-  3. Compile as extensões do SQLite:
+  3. Compile as extensões do SQLite: (_passo desnecessário nas versões mais recentes_)
 
   <code>prompt/db-megasena/sqlite/ <strong>make</strong></code>
