@@ -1,6 +1,6 @@
 # db-megasena
 
-Scripts para criação, atualização e consultas a DB dos concursos da MegaSena com utilização do <a href="http://www.sqlite.org" title="clique para acessar o website do SQLite">SQLite</a> mais extensões carregáveis, viabilizando analises estatísticas via <a href="http://www.r-project.org/" title="clique para acessar o website do R Statistical Computing...">R Statistical Computing Environment</a> ou similar.
+Scripts para criação, atualização e consultas a DB dos concursos da Mega-Sena com utilização do <a href="http://www.sqlite.org" title="clique para acessar o website do SQLite">SQLite</a> mais extensões carregáveis, viabilizando analises estatísticas via <a href="http://www.r-project.org/" title="clique para acessar o website do R Statistical Computing...">R Statistical Computing Environment</a> ou similar.
 
 A versão mais recente contempla a mudança na oferta dos dados públicos (_série temporal dos concursos_) de 06/05/2021.
 
@@ -8,7 +8,7 @@ A versão mais recente contempla a mudança na oferta dos dados públicos (_sér
 
 Após a montagem do projeto conforme documentado na página do wiki sobre <a href="https://github.com/dekassegui/db-megasena/wiki/Depend%C3%AAncias" title="clique para acessar o documento">Dependências</a>:
 
-  1. Execute o script que baixa os dados do site da <a href="http://www1.caixa.gov.br/loterias/loterias/megasena/megasena_resultado.asp" title="clique aqui para acessar o website da Caixa Econômica Federal">Caixa Econômica Federal > Loterias</a> para atualizar/criar o DB da MegaSena se necessário:
+  1. Execute o script que baixa os dados do site da <a href="http://loterias.caixa.gov.br/wps/portal/loterias/landing/megasena" title="link do download no final da página">Caixa Econômica Federal > Loterias > Mega-Sena</a> para atualizar/criar o DB da MegaSena se necessário:
 
   <code>prompt/ <strong>./atualiza-db.sh</strong></code>
 
