@@ -53,7 +53,7 @@ Observação: Graças a atualizações recentes do SQLite, tornou-se desnecesess
   2. Instale as dependências:
 
   <code>prompt/db-megasena/ <strong>sudo apt-get install</strong>
-  libxml2-utils xsltproc wget unzip sqlite3 libsqlite3-dev libpcre3-dev
+  libxml2-utils xsltproc wget unzip sqlite3 sqlite3-pcre libsqlite3-dev libpcre3-dev
   libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite r-cran-vcd
   r-cran-rcmdrmisc imagemagick pngcrush tidy</code>
 
