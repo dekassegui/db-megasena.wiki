@@ -2,7 +2,7 @@
 
 Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, disponíveis nos repositórios das principais distribuições Linux, sendo apenas necessário compilar as extensões do SQLite essenciais para a completa funcionalidade do projeto.
 
-Observação: Graças a atualizações recentes do SQLite, tornou-se desnecesessário compilar as extensões carregáveis e também porque há disponibilidade delas nos repositórios Linux.
+Observação: Graças a atualizações recentes do SQLite, tornou-se desnecessário compilar as extensões carregáveis e também porque há disponibilidade delas nos repositórios Linux.
 
 ## Softwares utilizados
 
