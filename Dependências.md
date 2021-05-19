@@ -2,17 +2,21 @@
 
 Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, disponíveis nos repositórios das principais distribuições Linux, sendo apenas necessário compilar as extensões do SQLite essenciais para a completa funcionalidade do projeto.
 
+Observação: Graças a atualizações recentes do SQLite, tornou-se desnecesessário compilar as extensões carregáveis e também porque há disponibilidade delas nos repositórios Linux.
+
 ## Softwares utilizados
 
 **libxml2-utils** é o pacote que contém o aplicativo **xmllint** responsável pela análise e extração de dados de documento HTML.
 
 **xsltproc** é o pacote que contém o aplicativo **xsltproc** responsável pela transformação de dados de documento XML.
 
-**wget** é o software para download do arquivo compactado que contém o documento HTML da série temporal de todos os concursos da MegaSena baixado frequentemente, portanto requer utilização sofisticada visando reduzir consumo de banda e processamento.
+**wget** é o software para download do arquivo compactado que contém o documento HTML da série temporal de todos os concursos da Mega-Sena baixado frequentemente, portanto requer utilização sofisticada visando reduzir consumo de banda e processamento.
 
 **unzip** é o software de compactação/descompactação do arquivo baixado que é descompactado, substituindo o arquivo HTML pré-existente conforme sua data de criação.
 
 **sqlite3** é o software de banco de dados resultantes da transformação dos dados extraídos do arquivo HTML em registros de tabelas SQL.
+
+**sqlite3-pcre** é a a extensão carregável que implementa Perl Compatible Regular Expression, aka PCRE, para pesquisas sofisticadas no DB.
 
 **libsqlite3-dev** é a biblioteca de desenvolvimento do SQLite na mesma versão do software previamente citado, com a qual construiremos a extensão que aumenta a funcionalidade do SQLite com funções SQL de interesse particular ao projeto.
 
@@ -22,7 +26,7 @@ Neste projeto usam-se vários softwares, todos gratuitos e de código aberto, di
 
 **libglib2.0-dev** é a biblioteca de desenvolvimento do GNU C Library (<strong>glibc</strong>), que torna possível o uso de funções de suporte a caracteres Unicode.
 
-**gcc** é o <strong>compilador C da GNU<strong> padrão, para construção da extensão SQLite. O comando de compilação da extensão está encapsulado num script disponível no subdiretório <em><strong>sqlite</strong></em>.
+**gcc** é o compilador C da GNU, para construção da extensão SQLite. O comando de compilação da extensão está encapsulado num script disponível no subdiretório <em><strong>sqlite</strong></em>.
 
 **make** é o utilitário que controla a compilação de executáveis e extensões.
 
