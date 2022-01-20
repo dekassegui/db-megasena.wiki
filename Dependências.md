@@ -44,6 +44,8 @@ Observação: Graças a atualizações recentes do SQLite, tornou-se desnecessá
 
 **tidy** é software consagrado para reparar documentos (x)html tornando-os válidos no padrão HTML da W3C, assim possibilitando extração de dados neles contidos via XSL.
 
+**xidel** é aplicativo para baixar e extrair dados de documentos <em>HTML/XML</em>, assim como <em>APIs JSON</em>, disponível em <a href="https://www.videlibri.de/xidel.html">Website do XIDEL</a>.
+
 ## Montagem do projeto
 
   1. Baixe os arquivos desse projeto:
