@@ -59,6 +59,19 @@ Observação: Graças a atualizações recentes do SQLite, tornou-se desnecessá
   libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite r-cran-vcd
   r-cran-rcmdrmisc imagemagick pngcrush tidy</code>
 
+***
+   A partir da atualização de **20 de janeiro de 2022**:
+
+  <code>prompt/db-megasena/ <strong>sudo apt-get install</strong>
+  wget unzip sqlite3 sqlite3-pcre libsqlite3-dev libpcre3-dev
+  libssl-dev libglib2.0-dev gcc make r-base r-cran-rsqlite r-cran-vcd
+  r-cran-rcmdrmisc imagemagick pngcrush tidy</code>
+
+   **Importante**: Instale o **xidel** do <a href="https://www.videlibri.de/xidel.html">Website do **XIDEL**</a>.
+
+***
+
+
   3. Compile as extensões do SQLite: (_passo desnecessário nas versões mais recentes_)
 
   <code>prompt/db-megasena/sqlite/ <strong>make</strong></code>
